@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – Kinspace</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+      color: #1a1a1a;
+      line-height: 1.7;
+    }
+    h1 { color: #4A90A4; font-size: 2rem; margin-bottom: 4px; }
+    h2 { color: #4A90A4; font-size: 1.15rem; margin-top: 36px; margin-bottom: 8px; }
+    p  { font-size: 1rem; margin-bottom: 12px; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    li { font-size: 1rem; margin-bottom: 6px; }
+    a  { color: #4A90A4; }
+    .updated { color: #888; font-size: 0.9rem; margin-bottom: 32px; display: block; }
+    hr { border: none; border-top: 1px solid #eee; margin: 40px 0; }
+    footer { color: #aaa; font-size: 0.85rem; text-align: center; }
+    nav { margin-bottom: 32px; }
+    nav a { margin-right: 16px; font-size: 0.95rem; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="terms.html">Terms of Service</a>
+  </nav>
+
+  <h1>Privacy Policy</h1>
+  <span class="updated">Last updated: March 2, 2026</span>
+
+  <p>Kinspace ("we", "our", or "us") is committed to protecting your privacy.
+  This Privacy Policy explains how we collect, use, and safeguard your
+  information when you use the Kinspace mobile application.</p>
+
+  <h2>1. Information We Collect</h2>
+  <p>We collect the following types of information:</p>
+  <ul>
+    <li><strong>Account Information:</strong> Your name and email address when
+        you register. Passwords are stored using one-way bcrypt hashing and
+        are never readable by us.</li>
+    <li><strong>Profile Information:</strong> Any profile details you choose
+        to add within the app.</li>
+    <li><strong>Messages:</strong> Messages you send within Spaces are stored
+        with end-to-end encryption (Fernet symmetric encryption). We cannot
+        read the content of your messages.</li>
+    <li><strong>Photos and Media:</strong> Images you choose to share within
+        Spaces, accessed only with your explicit permission.</li>
+    <li><strong>Voice Data:</strong> Voice input you provide to Rio, our
+        AI assistant, is processed to generate responses. Audio is not
+        stored after processing.</li>
+    <li><strong>Events, Tasks, and Reminders:</strong> Calendar events, tasks,
+        and reminders you create within Spaces.</li>
+    <li><strong>Usage Data:</strong> Basic technical information such as
+        device type and app version for stability and improvement purposes.</li>
+    <li><strong>Purchase Information:</strong> If you subscribe to Kinspace
+        Pro, the App Store processes payment on our behalf. We receive only
+        confirmation of your subscription status and expiry date — we never
+        see your payment card details.</li>
+  </ul>
+
+  <h2>2. How We Use Your Information</h2>
+  <ul>
+    <li>To create and manage your account</li>
+    <li>To enable private communication within your Spaces</li>
+    <li>To power the Rio AI assistant features</li>
+    <li>To send invitations to family and friends you invite</li>
+    <li>To manage your Kinspace Pro subscription and enforce plan limits</li>
+    <li>To improve app performance and fix bugs</li>
+    <li>To respond to support requests</li>
+  </ul>
+  <p>We do <strong>not</strong> sell, rent, or share your personal information
+  with third parties for marketing purposes.</p>
+
+  <h2>3. Data Storage and Security</h2>
+  <p>Your data is stored in a secure MongoDB database. Messages are encrypted
+  at rest using Fernet symmetric encryption. Account authentication uses
+  industry-standard JWT tokens with bcrypt password hashing. We use HTTPS
+  for all data transmission.</p>
+
+  <h2>4. Third-Party Services</h2>
+  <p>Kinspace uses the following third-party services:</p>
+  <ul>
+    <li><strong>MongoDB Atlas</strong> – Secure cloud database storage</li>
+    <li><strong>AI Language Model Provider</strong> – Powers Rio, our AI
+        assistant. Voice and text inputs are processed to generate responses
+        and are not retained after the session.</li>
+    <li><strong>Expo / EAS</strong> – App build and delivery infrastructure</li>
+    <li><strong>Apple App Store</strong> – Processes all in-app subscription
+        payments for Kinspace Pro. Apple's
+        <a href="https://www.apple.com/legal/privacy/" target="_blank">Privacy Policy</a>
+        governs their handling of payment data.</li>
+    <li><strong>RevenueCat</strong> – Subscription management platform.
+        RevenueCat receives your anonymised user ID and subscription status
+        to manage entitlements across devices. No personally identifiable
+        information beyond your user ID is shared with RevenueCat. See
+        <a href="https://www.revenuecat.com/privacy" target="_blank">RevenueCat's Privacy Policy</a>.</li>
+  </ul>
+
+  <h2>5. Subscriptions &amp; Billing</h2>
+  <p>Kinspace Pro is an auto-renewable subscription offered through the
+  Apple App Store. Payment is charged to your Apple ID at the time of
+  purchase confirmation. Subscriptions automatically renew unless cancelled
+  at least 24 hours before the end of the current billing period. You can
+  manage or cancel your subscription at any time through your device's
+  App Store account settings.</p>
+  <p>We store your subscription tier (<em>free</em> or <em>pro</em>) and
+  expiry date in our database solely to enforce plan features. We do not
+  store any payment card, billing address, or financial information.</p>
+
+  <h2>6. Permissions</h2>
+  <ul>
+    <li><strong>Camera:</strong> Used to take and share photos in Spaces</li>
+    <li><strong>Photo Library:</strong> Used to select and share existing
+        photos in Spaces</li>
+    <li><strong>Microphone:</strong> Used by Rio AI assistant for voice
+        commands. Not recorded or stored.</li>
+  </ul>
+  <p>All permissions are requested at the time they are needed and can be
+  revoked at any time in your device Settings.</p>
+
+  <h2>7. Data Retention</h2>
+  <p>Your data is retained for as long as your account is active. You may
+  delete your account at any time by contacting us at
+  <a href="mailto:prem.jiitian@gmail.com">prem.jiitian@gmail.com</a>, after
+  which all your personal data will be permanently deleted within 30 days.</p>
+
+  <h2>8. Children's Privacy</h2>
+  <p>Kinspace is not directed at children under the age of 13. We do not
+  knowingly collect personal information from children under 13. If you
+  believe a child has provided us with personal data, please contact us
+  and we will delete it promptly.</p>
+
+  <h2>9. Your Rights</h2>
+  <p>You have the right to:</p>
+  <ul>
+    <li>Access the personal data we hold about you</li>
+    <li>Request correction of inaccurate data</li>
+    <li>Request deletion of your data</li>
+    <li>Withdraw consent for optional data processing at any time</li>
+  </ul>
+  <p>To exercise any of these rights, contact us at
+  <a href="mailto:prem.jiitian@gmail.com">prem.jiitian@gmail.com</a>.</p>
+
+  <h2>10. Changes to This Policy</h2>
+  <p>We may update this Privacy Policy from time to time. We will notify
+  you of significant changes via the app or email. Continued use of Kinspace
+  after changes constitutes acceptance of the updated policy.</p>
+
+  <h2>11. Contact Us</h2>
+  <p>If you have any questions about this Privacy Policy, please contact us:</p>
+  <p>
+    <strong>Email:</strong> <a href="mailto:prem.jiitian@gmail.com">prem.jiitian@gmail.com</a><br/>
+    <strong>App:</strong> Kinspace
+  </p>
+
+  <hr/>
+  <footer>&copy; 2026 Kinspace. All rights reserved.</footer>
+</body>
+</html>
